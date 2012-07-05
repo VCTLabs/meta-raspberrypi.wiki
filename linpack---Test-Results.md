@@ -1,7 +1,7 @@
-# -mfloat-abi=softfp
+## -mfloat-abi=softfp
 
 Test results
 
-# -mfloat-abi=hard
+## -mfloat-abi=hard
 
 Test results
