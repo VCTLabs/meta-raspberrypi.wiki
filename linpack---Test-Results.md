@@ -1,9 +1,3 @@
-### -mfloat-abi=softfp
-
-Test results
-
-### -mfloat-abi=hard
-
 Memory required:  315K.
 LINPACK benchmark, Double precision.
 Machine precision:  15 digits.
