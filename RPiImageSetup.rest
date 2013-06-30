@@ -5,7 +5,7 @@ Initial Image Setup
 
 Download and expand the image file::
 
-$ wget http://www.arnolds.bogus/files/rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg.xz
+$ wget http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg.xz
 $ xz rpi-*
 
 Copy the image file to the card::
