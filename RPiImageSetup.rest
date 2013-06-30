@@ -1,11 +1,11 @@
-===================
-Initial Image Setup
-===================
+=====================
+ Initial Image Setup
+=====================
 
 Initial tips on what to tweak for an optimal experience.
 
 Setup MPD music folder
-----------------------
+======================
 
 You're free to expand the root partition to fill the card, however, be aware that mpd must own the music folder if you need it to update tags, etc.  The same is true for the playlist folder if you want to be able to create and manage playlists on-the-fly.  For ease of updating the music folder, either while the Pi is running or via an sdcard reader, the recommended setup is the following:
 
@@ -17,10 +17,11 @@ Using the above suggested method, the music partition will mount with full read/
 Either way, you'll need to copy your music files to the mpd music folder (default is /var/lib/mpd/music) in order for mpd to see them.
 
 Create some playlists
----------------------
+=====================
 
 The mpc package includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  So you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
 
 Configure empcd or lirc for your hardware
------------------------------------------
+=========================================
 
+This is the next paragraph
