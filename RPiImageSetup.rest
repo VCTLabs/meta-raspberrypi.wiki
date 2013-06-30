@@ -2,6 +2,8 @@
 Initial Image Setup
 ===================
 
+Initial tips on what to tweak for an optimal experience.
+
 Setup MPD music folder
 ----------------------
 
