@@ -1,7 +1,20 @@
+Initial tips on what to tweak for an optimal experience.
+
 Initial Image Setup
 ===================
 
-Initial tips on what to tweak for an optimal experience.
+Download and expand the image file::
+
+$ wget http://www.arnolds.bogus/files/rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg.xz
+$ xz rpi-*
+
+Copy the image file to the card::
+
+$ sudo dd if=rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg of=/dev/sdX bs=4M
+
+where /dev/sdX is your card reader device.  Boot the card the first time and manually start networking if it doesn't start the first time::
+
+$ ifup -a
 
 Setup MPD music folder
 ----------------------
