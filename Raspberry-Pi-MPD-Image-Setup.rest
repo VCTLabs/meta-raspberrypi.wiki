@@ -40,7 +40,7 @@ The mpc package includes a convenience wrapper called next_mpd_playlist.sh (whic
 Configure empcd or lirc for your hardware
 -----------------------------------------
 
-The music player daemon mpd is installed with the default config and should work out of the box.  Edit as desired, eg, you may want to enable the pid file or specify the alsa device explicitly.
+The music player daemon mpd is installed with the default config and should work out of the box.  Edit as desired, eg, you may want to enable the pid file or specify the alsa device explicitly.  To get started, add some content and connect to the RPi with any mpd client that allows you to save playlists (you may need to force a re-scan of the library the first time you connect after adding new content).  Create and save some playlists; the mpc client package includes a wrapper script for loading the next playlist based on querying the server for existing playlists.  Bind it to one of your keyboard or remote keys (no arguments required) and have fun ;)
 
 The input-event-driven mpd client empcd is installed and configured for the IPazzPort keyboard.  The current function key definitions more or less match the multimedia keys along the top row (but are defined as function keys so you don't have to actually press the blue "Fn" key first).  It should be obvious how to change the key mappings to match your own keyboard (don't forget to read the docs).
 
