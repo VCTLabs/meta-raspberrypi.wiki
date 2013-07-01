@@ -35,7 +35,7 @@ Either way, you'll need to copy your music files to the mpd music folder (defaul
 Create some playlists
 ---------------------
 
-The mpc package includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  So you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
+The mpc package includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load a named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  So you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
 
 Configure empcd or lirc for your hardware
 -----------------------------------------
