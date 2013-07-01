@@ -1,7 +1,7 @@
 Initial tips on what to tweak for an optimal experience.  Download the image and SDK here:
 
 * Current image: rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz_
-* Current SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130630.sh_
+* Current SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh_
 * Current feed: rpihf-ipk_
 
 Initial Image Setup
@@ -43,5 +43,5 @@ Configure empcd or lirc for your hardware
 This is the next paragraph
 
 .. _rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz
-.. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130630.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130630.sh
+.. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
