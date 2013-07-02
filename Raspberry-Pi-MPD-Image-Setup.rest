@@ -6,6 +6,8 @@ Initial tips on what to tweak for an optimal experience.  Download the image and
 * Current packages: image_recipe_
 * Original project page: raspberrypi_mpd_image_
 
+Please use the issue tracker for reporting problems and requesting features, additional packages, etc.
+
 Initial Image Setup
 ===================
 
