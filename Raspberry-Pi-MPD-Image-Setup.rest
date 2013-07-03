@@ -24,31 +24,39 @@ where /dev/sdX is your card reader device.  Boot the card the first time and man
 
 $ ifup -a
 
+If you don't have the IR sensor, then you can disable the lirc daemons::
+
+$ update-rc.d -f [lircd|lircexec] remove
+
 Setup MPD music folder
 ----------------------
 
-You're free to expand the root partition to fill the card, however, be aware that mpd must own the music folder if you need it to update tags, etc.  The same is true for the playlist folder if you want to be able to create and manage playlists on-the-fly.  For ease of updating the music folder, either while the Pi is running or via an sdcard reader, the recommended setup is the following:
+You're free to expand the root partition to fill the card, however, be aware that mpd must own the music folder if you need it to update tags, etc.  The same is true for the playlist folder if you want to be able to create and manage playlists on-the-fly.  Lastly, mpd *must* own the main mpd directory in order to write its database file.
+
+For ease of updating the music folder, either while the Pi is running or via an sdcard reader, the recommended setup is the following:
 
 1) Expand the rootfs to somewhere between 1 and 2 GBs (the initial rootfs is a little over 500 MBs)
 2) Make a vfat partition using the rest of the free space and mount it using the suggested mount line in /etc/fstab
 
 Using the above suggested method, the music partition will mount with full read/write permissions if you use a card reader in your desktop machine, and the mount line will use the actual mpd uid/gid for proper mpd permissions while the system is running.
 
-Either way, you'll need to copy your music files to the mpd music folder (default is /var/lib/mpd/music) in order for mpd to see them.
+Either way, you'll need to copy your music files to the mpd music folder (default is /var/lib/mpd/music) in order for mpd to see them.  See the mpd config file for helpful comments.
 
 Create some playlists
 ---------------------
 
-The mpc package includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load a named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  So you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
+To get started, add some content and connect to the RPi with any mpd client that allows you to save playlists (you may need to force a re-scan of the library the first time you connect after adding new content).  Create and save some playlists; use the handy wrapper script below for loading the next playlist (no arguments required) and have fun ;)
+
+The mpc package also includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load a named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  So you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
 
 Configure empcd or lirc for your hardware
 -----------------------------------------
 
-The music player daemon mpd is installed with the default config and should work out of the box.  Edit as desired, eg, you may want to enable the pid file or specify the alsa device explicitly.  To get started, add some content and connect to the RPi with any mpd client that allows you to save playlists (you may need to force a re-scan of the library the first time you connect after adding new content).  Create and save some playlists; use the wrapper script for loading the next playlist (no arguments required) and have fun ;)
+The music player daemon mpd is installed with the default config and should work out of the box.  Edit as desired, eg, you may want to enable the pid file or specify the alsa device explicitly.
 
-The input-event-driven mpd client empcd is installed and configured for the IPazzPort keyboard.  The current function key definitions more or less match the multimedia keys along the top row (but are defined as function keys so you don't have to actually press the blue "Fn" key first).  It should be obvious how to change the key mappings to match your own keyboard (don't forget to read the docs).
+The input-event-driven mpd client empcd is installed and configured for the IPazzPort keyboard/remote.  The current function key definitions for the keyboard side more or less match the multimedia keys along the top row (but are defined as function keys so you don't have to actually press the blue "Fn" key first).  It should be obvious how to change the key mappings to match your own keyboard (don't forget to read the docs).
 
-The lirc package includes a sizable selection of remote control configuration files, however if yours is not among them, you'll need to follow the documentation on how to create your own lirc_config_.  The Adafruit remote control project also includes an lirc config file for use with xbmc; the latest package update (already in the package feed) now includes lirc configs for the IPazzPort remote (for now you'll need to "opkg update && opkg upgrade" to get them).  You'll also need to add the lirc-rpi module to /etc/modules if you plan to use the IR sensor.
+The lirc package includes a sizable selection of remote control configuration files, however if yours is not among them, you'll need to follow the documentation on how to create your own lirc_config_.  The Adafruit remote control project also includes an lirc config file for use with the Adafruit remote and xbmc; the latest package update (already in the package feed) now includes lirc configs for the IPazzPort remote (for now you'll need to "opkg update && opkg upgrade" to get them).  You should also add the lirc-rpi module to /etc/modules if you plan to use the IR sensor.
 
 .. _rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh
