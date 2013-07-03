@@ -31,7 +31,7 @@ $ update-rc.d -f [lircd|lircexec] remove
 Setup MPD music folder
 ----------------------
 
-You're free to expand the root partition to fill the card, however, be aware that mpd must own the music folder if you need it to update tags, etc.  The same is true for the playlist folder if you want to be able to create and manage playlists on-the-fly.  Lastly, mpd *must* own the main mpd directory in order to write its database file.
+You're free to expand the root partition to fill the card, however, be aware that mpd must own the music folder if you need it to update tags, etc.  The same is true for the playlist folder if you want to be able to create and manage playlists on-the-fly.  Lastly, mpd *must* own the main mpd directory in order to write its database file.  If you choose to expand the root partition, you might want to use the audio group to give write permissions to your regular user account (not sure why everything isn't group audio already; maybe another package mod is in order).
 
 For ease of updating the music folder, either while the Pi is running or via an sdcard reader, the recommended setup is the following:
 
