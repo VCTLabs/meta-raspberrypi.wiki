@@ -38,7 +38,7 @@ For ease of updating the music folder, either while the Pi is running or via an 
 1) Expand the rootfs to somewhere between 1 and 2 GBs (the initial rootfs is a little over 500 MBs)
 2) Make a vfat partition using the rest of the free space and mount it using the suggested mount line in /etc/fstab
 
-Using the above suggested method, the music partition will mount with full read/write permissions if you use a card reader in your desktop machine, and the mount line will use the actual mpd uid/gid for proper mpd permissions while the system is running.
+Using the above method, the music partition will mount with full read/write permissions if you use a card reader in your desktop machine, and the mount line will use the actual mpd uid/gid for proper mpd permissions while the system is running.
 
 Either way, you'll need to copy your music files to the mpd music folder (default is /var/lib/mpd/music) in order for mpd to see them.  See the mpd config file for helpful comments.
 
