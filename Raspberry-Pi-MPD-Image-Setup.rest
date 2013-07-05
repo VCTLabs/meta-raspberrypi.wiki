@@ -1,6 +1,7 @@
-Initial tips on what to tweak for an optimal experience.  Download the image and SDK here:
+Initial tips on what to tweak for an optimal experience.  Download the images and SDK here:
 
-* Current image: rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz_
+* Current openbox image: rpi-xorg-image-raspberrypi-20130704200211.rootfs.rpi-sdimg.xz_
+* Current matchbox-sato image: rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz_
 * Current SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh_
 * Current feed: rpihf-ipk_
 * Current packages: image_recipe_
@@ -11,7 +12,9 @@ Please use the issue tracker for reporting problems and requesting features, add
 Initial Image Setup
 ===================
 
-Download and expand the image file::
+There are now two images available, the main differences being the desktop interface and the sato dependency on the network manager package connman.  The openbox image includes titnt2 and a minimal openbox menu setup, while the matchbox-sato image is based on a sato-themed matchbox desktop and minimal app setup (both images include the same set of basic applications listed on the above project page and image recipe).  The sato image may be useful for small displays and/or people new to Linux.
+
+Download and expand one of the image files::
 
 $ wget http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg.xz
 $ xz rpi-*
@@ -20,7 +23,7 @@ Copy the image file to the card::
 
 $ sudo dd if=rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg of=/dev/sdX bs=4M
 
-where /dev/sdX is your card reader device.  Boot the card the first time and manually start networking if it doesn't start the first time::
+where /dev/sdX is your card reader device.  Boot the card the first time and (xorg image only) manually start networking if it doesn't start the first time::
 
 $ ifup -a
 
@@ -59,6 +62,7 @@ The input-event-driven mpd client empcd is installed and configured for the IPaz
 The lirc package includes a sizable selection of remote control configuration files, however if yours is not among them, you'll need to follow the documentation on how to create your own lirc_config_.  The Adafruit remote control project also includes an lirc config file for use with the Adafruit remote and xbmc; the latest package update (already in the package feed) now includes lirc configs for the IPazzPort remote (for now you'll need to "opkg update && opkg upgrade" to get them).  You should also add the lirc-rpi module to /etc/modules if you plan to use the IR sensor.
 
 .. _rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20130630235207.rootfs.rpi-sdimg.xz
+.. _rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
 .. _raspberrypi_mpd_image: http://www.gentoogeek.org/steves_world/raspberrypi_mpd_image_html
