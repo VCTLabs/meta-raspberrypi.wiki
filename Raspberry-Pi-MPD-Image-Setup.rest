@@ -31,6 +31,10 @@ If you don't have the IR sensor, then you can disable the lirc daemons::
 
 $ update-rc.d -f [lircd|lircexec] remove
 
+Alternate image writing tool:
+
+Use Win32DiskImager_ to write the image file to the SDCard.
+
 Setup MPD music folder
 ----------------------
 
@@ -67,4 +71,5 @@ The lirc package includes a sizable selection of remote control configuration fi
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
 .. _raspberrypi_mpd_image: http://www.gentoogeek.org/steves_world/raspberrypi_mpd_image_html
 .. _image_recipe: https://github.com/sarnold/meta-raspberrypi/blob/master/recipes-core/images/rpi-xorg-image.bb
+.. _Win32DiskImager: http://sourceforge.net/projects/win32diskimager/
 .. _lirc_config: https://wiki.archlinux.org/index.php/Lirc#Making_a_configuration_file
