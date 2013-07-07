@@ -9,26 +9,26 @@ Initial tips on what to tweak for an optimal experience.  Download the images an
 
 Please use the issue tracker for reporting problems and requesting features, additional packages, etc.  Current build info and layer config::
 
-Build Configuration:
-BB_VERSION        = "1.19.0"
-BUILD_SYS         = "x86_64-linux"
-NATIVELSBSTRING   = "Ubuntu-12.04"
-TARGET_SYS        = "arm-poky-linux-gnueabi"
-MACHINE           = "raspberrypi"
-DISTRO            = "poky"
-DISTRO_VERSION    = "1.4+snapshot-20130707"
-TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs"
-TARGET_FPU        = "vfp"
-meta
-meta-yocto
-meta-yocto-bsp    = "master:7bf5c38e0f8bed9295f46773ade5336ec41044f6"
-meta-raspberrypi  = "master:7b8be2948b9eab10a79c920ffc7afa71758b1698"
-meta-oe
-meta-gnome
-meta-networking
-meta-multimedia
-meta-efl
-meta-xfce         = "master:72ddf338d848d613855c96259fcf9ffb57e98010"
+ Build Configuration:
+ BB_VERSION        = "1.19.0"
+ BUILD_SYS         = "x86_64-linux"
+ NATIVELSBSTRING   = "Ubuntu-12.04"
+ TARGET_SYS        = "arm-poky-linux-gnueabi"
+ MACHINE           = "raspberrypi"
+ DISTRO            = "poky"
+ DISTRO_VERSION    = "1.4+snapshot-20130707"
+ TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs"
+ TARGET_FPU        = "vfp"
+ meta
+ meta-yocto
+ meta-yocto-bsp    = "master:7bf5c38e0f8bed9295f46773ade5336ec41044f6"
+ meta-raspberrypi  = "master:7b8be2948b9eab10a79c920ffc7afa71758b1698"
+ meta-oe
+ meta-gnome
+ meta-networking
+ meta-multimedia
+ meta-efl
+ meta-xfce         = "master:72ddf338d848d613855c96259fcf9ffb57e98010"
 
 Initial Image Setup
 ===================
