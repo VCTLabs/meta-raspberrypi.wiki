@@ -75,7 +75,7 @@ $ sudo opkg upgrade
 
 Typing "opkg" with no arguments will give a list of commands and options (pipe the output to grep when using the "list" or "list-installed" options).  The following pages provide some additional system configuration details:
 
-
+* Network_Config_
 
 Build details
 -------------
@@ -113,4 +113,5 @@ For now, see the readme_ for more info.
 .. _image_recipe: https://github.com/sarnold/meta-raspberrypi/blob/master/recipes-core/images/rpi-xorg-image.bb
 .. _Win32DiskImager: http://sourceforge.net/projects/win32diskimager/
 .. _lirc_config: https://wiki.archlinux.org/index.php/Lirc#Making_a_configuration_file
+.. _Network_Config: https://github.com/sarnold/meta-raspberrypi/wiki/Network-Config
 .. _readme: https://github.com/sarnold/meta-raspberrypi/
