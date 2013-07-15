@@ -54,7 +54,7 @@ Create some playlists
 
 To get started, add some content and connect to the RPi with any mpd client that allows you to save playlists (you may need to force a re-scan of the library the first time you connect after adding new content).  Create and save some playlists; use the handy wrapper script below for loading the next playlist (no arguments required) and have fun ;)
 
-The mpc package also includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load a named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  So you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
+The mpc package includes a convenience wrapper called next_mpd_playlist.sh (which you can use if desired).  Since most mpd clients support a "load playlist <name>" command, you can easily configure one or more remote buttons to load a named playlist, however, it's even more convenient to be able to load the next playlist in the playlist folder (without needing to know the name of the playlist).  To do this, you can bind the included wrapper script to a single remote button and have it cycle through all playlists in alphabetical order.
 
 Configure empcd or lirc for your hardware
 -----------------------------------------
@@ -64,6 +64,18 @@ The music player daemon mpd is installed with the default config and should work
 The input-event-driven mpd client empcd is installed and configured for the IPazzPort keyboard/remote.  The current function key definitions for the keyboard side more or less match the multimedia keys along the top row (but are defined as function keys so you don't have to actually press the blue "Fn" key first).  It should be obvious how to change the key mappings to match your own keyboard (don't forget to read the docs).
 
 The lirc package includes a sizable selection of remote control configuration files, however if yours is not among them, you'll need to follow the documentation on how to create your own lirc_config_.  The Adafruit remote control project also includes an lirc config file for use with the Adafruit remote and xbmc; the latest package update (already in the package feed) now includes lirc configs for the IPazzPort remote (for now you'll need to "opkg update && opkg upgrade" to get them).  You should also add the lirc-rpi module to /etc/modules if you plan to use the IR sensor.
+
+Poky system config
+------------------
+
+The current OpenEmbedded build system (with or without Yocto/Poky) is designed to build any of several distributions, or even a custom "distro-less" build.  The current builds linked above are based on the default "Poky" distribution and are built off the master branches of all repos.  The packaging tools are based on a simplified interface to a deb-style package format.  The packages use the suffix ".ipk" and the primary package manager tool is "opkg" (note: the two different images use the same package feed, so you can always install the available packages into either image).  Think of opkg as a simple version of apt-get and it should be fairly straight-forward.  For example, the first thing you should do after you boot the Pi with an active Internet connection is::
+
+$ sudo opkg update
+$ sudo opkg upgrade
+
+Typing "opkg" with no arguments will give a list of commands and options (pipe the output to grep when using the "list" or "list-installed" options).  The following pages provide some additional system configuration details:
+
+
 
 Build details
 -------------
