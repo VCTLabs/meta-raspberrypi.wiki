@@ -7,28 +7,7 @@ Initial tips on what to tweak for an optimal experience.  Download the images an
 * Current packages: image_recipe_
 * Original project page: raspberrypi_mpd_image_
 
-Please use the issue tracker for reporting problems and requesting features, additional packages, etc.  Current build info and layer config::
-
- Build Configuration:
- BB_VERSION        = "1.19.0"
- BUILD_SYS         = "x86_64-linux"
- NATIVELSBSTRING   = "Ubuntu-12.04"
- TARGET_SYS        = "arm-poky-linux-gnueabi"
- MACHINE           = "raspberrypi"
- DISTRO            = "poky"
- DISTRO_VERSION    = "1.4+snapshot-20130707"
- TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs"
- TARGET_FPU        = "vfp"
- meta
- meta-yocto
- meta-yocto-bsp    = "master:7bf5c38e0f8bed9295f46773ade5336ec41044f6"
- meta-raspberrypi  = "master:7b8be2948b9eab10a79c920ffc7afa71758b1698"
- meta-oe
- meta-gnome
- meta-networking
- meta-multimedia
- meta-efl
- meta-xfce         = "master:72ddf338d848d613855c96259fcf9ffb57e98010"
+Please use the issue tracker for reporting problems and requesting features, additional packages, etc.  
 
 Initial Image Setup
 ===================
@@ -86,6 +65,34 @@ The input-event-driven mpd client empcd is installed and configured for the IPaz
 
 The lirc package includes a sizable selection of remote control configuration files, however if yours is not among them, you'll need to follow the documentation on how to create your own lirc_config_.  The Adafruit remote control project also includes an lirc config file for use with the Adafruit remote and xbmc; the latest package update (already in the package feed) now includes lirc configs for the IPazzPort remote (for now you'll need to "opkg update && opkg upgrade" to get them).  You should also add the lirc-rpi module to /etc/modules if you plan to use the IR sensor.
 
+Build details
+-------------
+
+Current build info and layer config::
+
+ Build Configuration:
+ BB_VERSION        = "1.19.0"
+ BUILD_SYS         = "x86_64-linux"
+ NATIVELSBSTRING   = "Ubuntu-12.04"
+ TARGET_SYS        = "arm-poky-linux-gnueabi"
+ MACHINE           = "raspberrypi"
+ DISTRO            = "poky"
+ DISTRO_VERSION    = "1.4+snapshot-20130707"
+ TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs"
+ TARGET_FPU        = "vfp"
+ meta
+ meta-yocto
+ meta-yocto-bsp    = "master:7bf5c38e0f8bed9295f46773ade5336ec41044f6"
+ meta-raspberrypi  = "master:7b8be2948b9eab10a79c920ffc7afa71758b1698"
+ meta-oe
+ meta-gnome
+ meta-networking
+ meta-multimedia
+ meta-efl
+ meta-xfce         = "master:72ddf338d848d613855c96259fcf9ffb57e98010"
+
+For now, see the readme_ for more info.
+
 .. _rpi-xorg-image-raspberrypi-20130704200211.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20130704200211.rootfs.rpi-sdimg.xz
 .. _rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh
@@ -94,3 +101,4 @@ The lirc package includes a sizable selection of remote control configuration fi
 .. _image_recipe: https://github.com/sarnold/meta-raspberrypi/blob/master/recipes-core/images/rpi-xorg-image.bb
 .. _Win32DiskImager: http://sourceforge.net/projects/win32diskimager/
 .. _lirc_config: https://wiki.archlinux.org/index.php/Lirc#Making_a_configuration_file
+.. _readme: https://github.com/sarnold/meta-raspberrypi/
