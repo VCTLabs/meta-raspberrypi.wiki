@@ -2,7 +2,11 @@ The main difference between the two images in terms of networking configuration 
 
 For the matchbox-sato image, you can let connmand do its thing, as well as try the desktop applet.  If you'd rather fall back to using the interfaces file, then you can either 1) disable the startup of connmand, or 2) remove the connman-related packages (you can always re-install from the feed).  I had weird results using the applet with wireless; YMMV.
 
-For the openbox image, there is no real network manager to speak of; other than wpa passphrases and the like, all network configuration is done in /etc/network/interfaces (pretty much the same as a basic debian install).  The interfaces file is pre-configured with some default interfaces, but may need to be adapted to your needs.  Most things should Just Work, however, wireless access may need some extra configuration.  Also, on the first boot, you should login and do "ifup -a" to start networking.  For wireless, boot the Pi with the wifi adapter plugged in and the AP in range, then generate your wpa key config::
+For the openbox image, there is no real network manager to speak of; other than wpa passphrases and the like, all network configuration is done in /etc/network/interfaces (pretty much the same as a basic debian install).  The interfaces file is pre-configured with some default interfaces, but may need to be adapted to your needs::
+
+$ sudo vim /etc/network/interfaces
+
+Most things should Just Work, however, wireless access may need some extra configuration.  Also, on the first boot, you should login and do "ifup -a" to start networking.  For wireless, boot the Pi with the wifi adapter plugged in and the AP in range, then generate your wpa key config::
 
 $ wpa_passphrase <your_ssid> <your_wpa2_passphrase> >> /etc/wpa_supplicant.conf
 
