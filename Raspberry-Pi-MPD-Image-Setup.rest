@@ -1,7 +1,7 @@
 Initial tips on what to tweak for an optimal experience.  Download the images and SDK here:
 
-* Current openbox image: rpi-xorg-image-raspberrypi-20130704200211.rootfs.rpi-sdimg.xz_
-* Current matchbox-sato image: rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz_
+* Current openbox image: rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz_
+* Current matchbox-sato image: rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz_
 * Current SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130716.sh_
 * Current feed: rpihf-ipk_
 * Current packages: image_recipe_
@@ -105,8 +105,8 @@ Current build info and layer config::
 
 For now, see the readme_ for more info.
 
-.. _rpi-xorg-image-raspberrypi-20130704200211.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20130704200211.rootfs.rpi-sdimg.xz
-.. _rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-sato-image-raspberrypi-20130704201854.rootfs.rpi-sdimg.xz
+.. _rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz
+.. _rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130701.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130716.sh
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
 .. _raspberrypi_mpd_image: http://www.gentoogeek.org/steves_world/raspberrypi_mpd_image_html
