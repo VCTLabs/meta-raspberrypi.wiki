@@ -2,7 +2,7 @@ The main difference between the rpi-xorg and rpi-sato images in terms of network
 
 For the matchbox-sato image, you can let connmand do its thing, as well as try the desktop applet.  If you'd rather fall back to using the interfaces file, then you can either 1) disable the startup of connmand, or 2) remove the connman-related packages (you can always re-install from the feed).  I had weird results using the applet with wireless; YMMV.
 
-For the openbox image, there is no real network manager to speak of; other than wpa passphrases and the like, all network configuration is done in /etc/network/interfaces (pretty much the same as a basic debian install).  The interfaces file is pre-configured with some default interfaces, but may need to be adapted to your needs::
+For the openbox image, there is no real network manager to speak of; other than wpa passphrases and the like, all network configuration is done in /etc/network/interfaces (pretty much the same as a basic debian install).  The interfaces file is pre-configured with some default interfaces, but may need to be adapted to your needs.  To view/edit the default config::
 
 $ sudo vim /etc/network/interfaces
 
@@ -14,4 +14,4 @@ This will append a "network" section to the config file with the AP name and you
 
 # ifup wlan0
 
-You should see it obtain an IP address and echo some DNS servers, etc.  If it fails to get a DHCP lease, then check your settings in /etc/wpa_supplicant.conf and make sure the ssid and human version of the psk are correct.  Once you have a working wpa config, then you should be able to use wifi-radar to connect and disconnect; if using WPA, you should set the "driver" to "wext" in the connection config.
+You should see it obtain an IP address and echo some DNS servers, etc.  If it fails to get a DHCP lease, then check your settings in /etc/wpa_supplicant.conf and make sure the ssid and human version of the psk are correct.  Once you have a working wpa config, then you should be able to use wifi-radar to connect and disconnect; if using WPA/WPA2, you should set the "driver" to "wext" in the connection config.
