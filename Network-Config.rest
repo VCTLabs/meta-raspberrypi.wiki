@@ -8,10 +8,10 @@ $ sudo vim /etc/network/interfaces
 
 Most things should Just Work, however, wireless access may need some extra configuration.  Also, on the first boot, you should login and do "ifup -a" to start networking.  For wireless, boot the Pi with the wifi adapter plugged in and the AP in range, then generate your wpa key config::
 
-$ wpa_passphrase <your_ssid> <your_wpa2_passphrase> >> /etc/wpa_supplicant.conf
+# wpa_passphrase <your_ssid> <your_wpa2_passphrase> >> /etc/wpa_supplicant.conf
 
 This will append a "network" section to the config file with the AP name and your (encoded) key.  To test it, try the following command::
 
-$ ifup wlan0
+# ifup wlan0
 
 You should see it obtain an IP address and echo some DNS servers, etc.  If it fails to get a DHCP lease, then check your settings in /etc/wpa_supplicant.conf and make sure the ssid and human version of the psk are correct.  Once you have a working wpa config, then you should be able to use wifi-radar to connect and disconnect; if using WPA, you should set the "driver" to "wext" in the connection config.
