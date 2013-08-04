@@ -1,11 +1,13 @@
 Initial tips on what to tweak for an optimal experience.  Download the images and SDK here:
 
-* Current openbox image: rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz_
-* Current matchbox-sato image: rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz_
-* Current SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130716.sh_
-* Current feed: rpihf-ipk_
-* Current packages: image_recipe_
-* Original project page: raspberrypi_mpd_image_
+* Current images:
+ * openbox image: rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz_
+ * matchbox-sato image: rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz_
+* Extras:
+ * Cross-toolchain and SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130716.sh_
+ * Package feed: rpihf-ipk_
+ * List of packages: image_recipe_
+ * Original project page: raspberrypi_mpd_image_
 
 Please use the issue tracker for reporting problems and requesting features, additional packages, etc.  
 
