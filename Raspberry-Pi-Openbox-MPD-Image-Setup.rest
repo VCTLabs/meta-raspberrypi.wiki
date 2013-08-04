@@ -1,13 +1,13 @@
 This fork of the meta-raspberrypi layer contains both additional/modified recipes and image recipes that I find useful for various mobile tasks, as well as the mpd and remote control support.  All OS images include kernel and firmware support for a variety of USB wireless peripherals (wifi/bluetooth/3G) and IR remote controls (the latter requires an IR sensor).  
 
 * Current images:
-  - openbox image: rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz_
-  - matchbox-sato image: rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz_
+ - openbox image: rpi-xorg-image-raspberrypi-20130716034345.rootfs.rpi-sdimg.xz_
+ - matchbox-sato image: rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz_
 * Extras:
-  - Cross-toolchain and SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130716.sh_
-  - Package feed: rpihf-ipk_
-  - List of packages: image_recipe_
-  - Original project page: raspberrypi_mpd_image_
+ - Cross-toolchain and SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130716.sh_
+ - Package feed: rpihf-ipk_
+ - List of packages: image_recipe_
+ - Original project page: raspberrypi_mpd_image_
 
 Please use the issue tracker for reporting problems and requesting features, additional packages, etc.  
 
