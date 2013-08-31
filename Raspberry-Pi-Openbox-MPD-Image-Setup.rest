@@ -27,17 +27,17 @@ Copy the image file to the card::
 
 $ sudo dd if=rpi-xorg-image-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg of=/dev/sdX bs=4M
 
-where /dev/sdX is your card reader device.  Boot the card the first time and (xorg image only) manually start networking if it doesn't start the first time::
+where /dev/sdX is your card reader device.  Boot the card the first time and check the network interfaces::
 
-$ ifup -a
+$ ifconfig -a
 
-If you don't have the IR sensor, then you can disable the lirc daemons::
+The default ethernet interface config for both images is DHCP on eth0; to change it, edit the interfaces file on the xorg image or wrestle connman on the sato image.  If you don't have the IR sensor, then you can disable the lirc daemons::
 
 $ update-rc.d -f [lircd|lircexec] remove
 
 Alternate image writing tool:
 
-Use Win32DiskImager_ to write the image file to the SDCard.
+If your desktop runs some flavor of Windows, you can use Win32DiskImager_ to write the image file to the SDCard.
 
 Setup MPD music folder
 ----------------------
