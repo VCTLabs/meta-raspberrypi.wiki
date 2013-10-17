@@ -43,6 +43,10 @@ where /dev/sdX is your card reader device.  Boot the card the first time and che
 
 $ ifconfig -a
 
+If you don't see properly configured network interfaces, do::
+
+$ ifup -a
+
 The default ethernet interface config for both images is DHCP on eth0; to change it, edit the interfaces file on the xorg image or wrestle connman on the sato image.  If you don't have the IR sensor, then you can disable the lirc daemons::
 
 $ update-rc.d -f [lircd|lircexec] remove
