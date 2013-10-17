@@ -102,27 +102,7 @@ Build details
 
 Current rpi-xorg image build info and layer config::
 
-Build Configuration:
-BB_VERSION        = "1.20.0"
-BUILD_SYS         = "x86_64-linux"
-NATIVELSBSTRING   = "Ubuntu-12.04"
-TARGET_SYS        = "arm-poky-linux-gnueabi"
-MACHINE           = "raspberrypi"
-DISTRO            = "poky"
-DISTRO_VERSION    = "1.5"
-TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs no-thumb-interwork"
-TARGET_FPU        = "vfp"
-meta
-meta-yocto
-meta-yocto-bsp    = "master:39388bd7267c5c75d12b2d992ee58c7e518d8e10"
-meta-raspberrypi  = "master:077929a1aeb259eb8aac3deb86d8e38ea3b0cd59"
-meta-oe
-meta-gnome
-meta-networking
-meta-filesystems
-meta-multimedia
-meta-efl
-meta-xfce         = "master:0ffc5f7ae91d06fb8e1d71e0b7cd08b94cad9060"
+Test me
 
 For now, see the readme_ for more info.
 
