@@ -102,7 +102,7 @@ Build details
 
 Current build info and layer config::
 
- Build Configuration:
+Build Configuration:
 BB_VERSION        = "1.20.0"
 BUILD_SYS         = "x86_64-linux"
 NATIVELSBSTRING   = "Ubuntu-12.04"
