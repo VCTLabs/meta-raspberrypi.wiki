@@ -97,12 +97,33 @@ Typing "opkg" with no arguments will give a list of commands and options (pipe t
 
 * Network_Config_
 
+In addition to the basic network/init setup used by the rpi-xorg image, there are also systemd and various network manager options (there are packages for connman and NetworkManager, but wicd doesn't seem to have and existing recipe in the usual places).  Feel free to build/try them...
+
 Build details
 -------------
 
 Current rpi-xorg image build info and layer config::
 
-Test me
+BB_VERSION        = "1.20.0"
+BUILD_SYS         = "x86_64-linux"
+NATIVELSBSTRING   = "Ubuntu-12.04"
+TARGET_SYS        = "arm-poky-linux-gnueabi"
+MACHINE           = "raspberrypi"
+DISTRO            = "poky"
+DISTRO_VERSION    = "1.5"
+TUNE_FEATURES     = "armv6 vfp callconvention-hard arm1176jzfs no-thumb-interwork"
+TARGET_FPU        = "vfp"
+meta
+meta-yocto
+meta-yocto-bsp    = "master:39388bd7267c5c75d12b2d992ee58c7e518d8e10"
+meta-raspberrypi  = "master:593dd7d0a3a3d11eba8a8986270160884ae4af55"
+meta-oe
+meta-gnome
+meta-networking
+meta-filesystems
+meta-multimedia
+meta-efl
+meta-xfce         = "master:855d1d183ea8801a6db75d71e8406ddaa0f61042"
 
 For now, see the readme_ for more info.
 
