@@ -100,7 +100,7 @@ Typing "opkg" with no arguments will give a list of commands and options (pipe t
 Build details
 -------------
 
-Current build info and layer config::
+Current rpi-xorg image build info and layer config::
 
 Build Configuration:
 BB_VERSION        = "1.20.0"
