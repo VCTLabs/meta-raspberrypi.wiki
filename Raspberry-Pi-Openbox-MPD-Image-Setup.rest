@@ -105,6 +105,7 @@ Build details
 Current rpi-xorg image build info and layer config:
 
 ::
+
  BB_VERSION        = "1.20.0"
  BUILD_SYS         = "x86_64-linux"
  NATIVELSBSTRING   = "Ubuntu-12.04"
