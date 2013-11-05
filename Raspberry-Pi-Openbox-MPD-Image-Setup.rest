@@ -105,7 +105,6 @@ Build details
 Current rpi-xorg image build info and layer config:
 
 ::
-
  BB_VERSION        = "1.20.0"
  BUILD_SYS         = "x86_64-linux"
  NATIVELSBSTRING   = "Ubuntu-12.04"
@@ -118,14 +117,15 @@ Current rpi-xorg image build info and layer config:
  meta
  meta-yocto
  meta-yocto-bsp    = "master:39388bd7267c5c75d12b2d992ee58c7e518d8e10"
- meta-raspberrypi  = "master:593dd7d0a3a3d11eba8a8986270160884ae4af55"
+ meta-raspberrypi  = "master:d78e6980ee3f801f002d5f9cab20de4db7924b25"
+ meta-erlang       = "master:34dbab67991b161112360f32dde1c61496616223"
  meta-oe
  meta-gnome
  meta-networking
  meta-filesystems
  meta-multimedia
  meta-efl
- meta-xfce         = "master:855d1d183ea8801a6db75d71e8406ddaa0f61042"
+ meta-xfce         = "master:0ffc5f7ae91d06fb8e1d71e0b7cd08b94cad9060"
 
 For now, see the readme_ for more info.
 
