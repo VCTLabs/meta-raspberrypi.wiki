@@ -11,7 +11,8 @@ This fork of the meta-raspberrypi layer contains both additional/modified recipe
  - List of packages: image_recipe_
  - Original project page: raspberrypi_mpd_image_
 
-New: build your own image-based custom SDK/toolchain (also, even newer, erlang packages are in the feed)
+New: build your own image-based custom SDK/toolchain (also, even newer, erlang packages are in the feed) 
+Note the erlang recipes have been moved to my local fork of meta-erlang_
 
 The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, rpi-xorg-image).  Then do::
 
@@ -135,6 +136,7 @@ For now, see the readme_ for more info.
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
 .. _raspberrypi_mpd_image: http://www.gentoogeek.org/steves_world/raspberrypi_mpd_image_html
+.. _meta-erlang: https://github.com/sarnold/meta-erlang
 .. _image_recipe: https://github.com/sarnold/meta-raspberrypi/blob/master/recipes-core/images/rpi-xorg-image.bb
 .. _Win32DiskImager: http://sourceforge.net/projects/win32diskimager/
 .. _lirc_config: https://wiki.archlinux.org/index.php/Lirc#Making_a_configuration_file
