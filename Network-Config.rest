@@ -20,15 +20,17 @@ If you don't want to use the current GUI/cli to manipulate the wifi interface, y
 
 ::
 
-ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
-update_config=1
-ap_scan=1  <=  add this line
+ ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+ update_config=1
+ ap_scan=1  <=  add this line
 
-and leave the network block as-is.  Then edit /etc/network/interfaces and replace the existing wlan0 section with something like the following, substituting static network info for dhcp as needed::
+and leave the network block as-is.  Then edit /etc/network/interfaces and replace the existing wlan0 section with something like the following, substituting static network info for dhcp as needed:
 
-auto wlan0
-iface wlan0 inet dhcp
-wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
+::
+
+ auto wlan0
+ iface wlan0 inet dhcp
+        wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
 
 Note the last line is now "wpa-conf" instead of "wpa-roam".  For multiple networks, you need to name each network block in the wpa_supplicant.conf file like this::
 
