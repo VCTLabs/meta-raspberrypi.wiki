@@ -32,8 +32,10 @@ and leave the network block as-is.  Then edit /etc/network/interfaces and replac
  iface wlan0 inet dhcp
         wpa-conf /etc/wpa_supplicant/wpa_supplicant.conf
 
-Note the last line is now "wpa-conf" instead of "wpa-roam".  For multiple networks, you need to name each network block in the wpa_supplicant.conf file like this::
+Note the last line is now "wpa-conf" instead of "wpa-roam".  For multiple networks, you need to name each network block in the wpa_supplicant.conf file like this:
 
-id_str="my_id"
+::
+
+ id_str="my_id"
 
 where "my_id" is something like "work" or "home".  Then use the same id as the interface name in the /etc/network/interfaces file instead of wlan0 (if you leave the line with "default" uncommented it should work with the default network block, ie, without a name).
