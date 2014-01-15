@@ -13,7 +13,7 @@ This fork of the meta-raspberrypi layer contains both additional/modified recipe
 
 New: build your own image-based custom SDK/toolchain (also, even newer, erlang packages are in the feed)
 
-Note the erlang recipes have been moved to my local fork of meta-erlang_
+Note the erlang recipes have been pushed back upstream to meta-erlang_
 
 The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, rpi-xorg-image).  Then do::
 
@@ -104,6 +104,8 @@ In addition to the basic network/init setup used by the rpi-xorg image, there ar
 Build details
 -------------
 
+Note: The xorg desktop piece is now broken out as meta-alt-desktop-extras_.  If you plan to build from source, you'll need to clone both repositories and and add them to bblayers.conf.
+
 Current rpi-xorg image build info and layer config:
 
 ::
@@ -142,4 +144,5 @@ For now, see the readme_ for more info.
 .. _Win32DiskImager: http://sourceforge.net/projects/win32diskimager/
 .. _lirc_config: https://wiki.archlinux.org/index.php/Lirc#Making_a_configuration_file
 .. _Network_Config: https://github.com/sarnold/meta-raspberrypi/wiki/Network-Config
+.. _meta-alt-desktop-extras: https://github.com/sarnold/meta-alt-desktop-extras
 .. _readme: https://github.com/sarnold/meta-raspberrypi/
