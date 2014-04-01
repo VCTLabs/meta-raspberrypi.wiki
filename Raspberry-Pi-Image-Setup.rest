@@ -21,9 +21,9 @@ $ bitbake -c populate_sdk xorg-openbox-image
 
 Please use the one of the github issue trackers for reporting problems and requesting features, additional packages, etc.
 
-meta-raspberrypi: https://github.com/sarnold/meta-raspberrypi/issues
+Issues with meta-raspberrypi: https://github.com/sarnold/meta-raspberrypi/issues
 
-meta-alt-desktop-extras: https://github.com/sarnold/meta-alt-desktop-extras/issues
+Issues with meta-alt-desktop-extras: https://github.com/sarnold/meta-alt-desktop-extras/issues
 
 For some initial tips on what to tweak for an optimal experience, see below, as well as the meta-alt-wiki_.
 
