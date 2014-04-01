@@ -112,4 +112,4 @@ See the meta-alt-wiki_ for more info.
 .. _image_recipes: https://github.com/sarnold/meta-alt-desktop-extras/tree/master/recipes-core/images
 .. _Win32DiskImager: http://sourceforge.net/projects/win32diskimager/
 .. _lirc_config: https://wiki.archlinux.org/index.php/Lirc#Making_a_configuration_file
-.. _Network_Config: https://github.com/sarnold/meta-raspberrypi/wiki/Network-Config
+.. _Network_Config: https://github.com/sarnold/meta-alt-desktop-extras/wiki/Network-Config
