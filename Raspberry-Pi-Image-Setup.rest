@@ -47,7 +47,7 @@ $ ifup -a
 
 or just reboot and the network should come up normally after the first boot.  Login as the default user "rpi" with password "raspberrypi" and don't forget to change your password.  The rpi user belongs to the sudo group so "sudo -i" will switch to the root user.  Add groups as needed.
 
-The default ethernet interface config for both images is DHCP on eth0; to change it, edit the interfaces file on the xorg image or wrestle connman on the sato image.  If you don't have the IR sensor, then you can disable the lirc daemons::
+The default ethernet interface config for all images is DHCP on eth0; to change it, edit the interfaces file on the xorg image or wrestle connman on the sato image.  If you don't have the IR sensor, then you can disable the lirc daemons::
 
 $ update-rc.d -f [lircd|lircexec] remove
 
