@@ -1,4 +1,4 @@
-This fork of the meta-raspberrypi layer contains both additional/modified recipes and a custom kernel config, and still supports the mpd and remote control support required for the new images.  There are new builds available and new image recipes; the Xorg images and application tweaks have been moved to a new layer:  https://github.com/sarnold/meta-alt-desktop-extras/wiki
+This fork of the meta-raspberrypi layer contains both additional/modified recipes and a custom kernel config, and still supports the mpd and remote control support required for the new images.  There are new builds available and new image recipes; the Xorg images and application tweaks have been moved to a new layer: meta-alt-desktop-extras_.
 
 There are both new console and xorg images in the above repo, and a few custom raspberrypi extras remain here (including a slightly tweaked rpi-console-image with full SSH kernel modules).
 
@@ -102,6 +102,7 @@ Current rpi-xorg image build info and layer config:
 
 See the meta-alt-wiki_ for more info.
 
+.. _meta-alt-desktop-extras: https://github.com/sarnold/meta-alt-desktop-extras
 .. _rpi-xorg-image-raspberrypi-20131008030206.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20131008030206.rootfs.rpi-sdimg.xz
 .. _rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh
