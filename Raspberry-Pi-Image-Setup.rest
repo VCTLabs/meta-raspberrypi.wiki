@@ -4,10 +4,13 @@ There are both new console and xorg images in the above repo, and a few custom r
 
 Note the manual network start (via ifup -a) on first boot is no longer a requirement (yay! progress...).  The first boot is still not starting the network interfaces, but second and subsequent boots work normally.
 
-* Current images:
- - openbox image: xorg-openbox-image-raspberrypi-20131008030206.rootfs.rpi-sdimg.xz_  (recommended)
- - matchbox-sato image: rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz_
-* Extras:
+* Current images
+ + built from this layer:
+  - basic console image: rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz_
+ + built from this layer with meta-alt-desktop-extras_:
+  - enhanced console image: console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz_
+  - xorg openbox image: xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz_
+* Extras
  - Cross-toolchain and SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh_
  - Package feed: rpihf-ipk_
  - List of installed packages: image_recipes_
@@ -105,8 +108,9 @@ Current rpi-xorg image build info and layer config:
 See the meta-alt-wiki_ for more info.
 
 .. _meta-alt-desktop-extras: https://github.com/sarnold/meta-alt-desktop-extras
-.. _rpi-xorg-image-raspberrypi-20131008030206.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-xorg-image-raspberrypi-20131008030206.rootfs.rpi-sdimg.xz
-.. _rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-sato-image-raspberrypi-20130716045502.rootfs.rpi-sdimg.xz
+.. _rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/rpi-console-image-raspberrypi-20140403164719.rootfs.rpi-sdimg.xz
+.. _console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz
+.. _xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz: http://www.gentoogeek.org/files/xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz
 .. _poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh: http://www.gentoogeek.org/files/poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh
 .. _rpihf-ipk: http://www.gentoogeek.org/rpihf-ipk/
 .. _raspberrypi_mpd_image: http://www.gentoogeek.org/steves_world/raspberrypi_mpd_image_html
