@@ -11,7 +11,7 @@ Note the manual network start (via ifup -a) on first boot is no longer a require
   - enhanced console image: console-image-plus-raspberrypi-20140401201139.rootfs.rpi-sdimg.xz_  (>= 1 GB card)
   - xorg openbox image: xorg-openbox-image-raspberrypi-20140401210331.rootfs.rpi-sdimg.xz_  (>= 2 GB MB card)
 
-Each image has a minimum of ~200 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.
+Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller than the card size).  The xorg image may fit on a 1 GB SD Card, but I haven't tried anything that small for a while.
 
 * Extras
  - Cross-toolchain and SDK: poky-eglibc-x86_64-arm-toolchain-gmae-1.4+snapshot-20130806.sh_
