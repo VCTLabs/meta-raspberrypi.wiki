@@ -19,7 +19,7 @@ Each image has a minimum of ~250 MBs of free space (the actual rootfs is smaller
  - List of installed packages: image_recipes_
  - Original project page: raspberrypi_mpd_image_
 
-.. Note:: The above toolchain is slightly behind the latest images.  Check back for updates.
+.. Note:: The current toolchain is slightly behind the latest images.  Check back for updates.
 
 The cross-toolchain and SDK linked above is fairly small, since it only provides basic system library support.  For building apps against a given runtime image, you would need to find and install all the required development packages into your local SDK sysroot (which is way too much work).  The answer is building a custom image-based SDK of your very own.  To build one, start by following the README and build an RPi image (eg, rpi-xorg-image).  Then do::
 
