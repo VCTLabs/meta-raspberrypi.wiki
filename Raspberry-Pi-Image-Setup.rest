@@ -48,7 +48,7 @@ Copy the image file to the card::
 
  $ sudo dd if=console-image-plus-raspberrypi-<image_date_stamp>.rootfs.rpi-sdimg of=/dev/sdX bs=4M
 
-where /dev/sdX is your card reader device.  You can start the network interfaces manually on first boot
+where /dev/sdX is your card reader device.  You can start the network interfaces manually on first boot::
 
 $ ifup -a
 
